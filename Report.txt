@@ -1,0 +1,64 @@
+AI Assignment: Path Planning using A* and Dijkstra (Lua)
+
+Objective:
+The objective of this assignment was to implement optimal path planning using the A* search algorithm and compare it with Dijkstra’s algorithm on a motion planning graph.
+
+Dataset:
+Two input CSV files were provided:
+
+1. nodes.csv
+Contains:
+Node ID, position (x,y), and heuristic estimate to goal.
+
+2. edges.csv
+Contains:
+Connections between nodes and traversal costs.
+
+Graph Representation:
+The graph was represented using adjacency lists constructed from the CSV data.
+
+Algorithms Implemented:
+
+1. A* Search Algorithm
+A* uses:
+
+f(n) = g(n) + h(n)
+
+Where:
+g(n) is the actual path cost from start.
+h(n) is the heuristic estimate from the current node to goal.
+
+The heuristic values were directly taken from nodes.csv.
+
+2. Dijkstra’s Algorithm
+Dijkstra’s algorithm computes the shortest path using only path cost without heuristic guidance.
+
+Implementation Details:
+
+- Implemented in Lua
+- Graph loaded from CSV files
+- Parent tracking used for path reconstruction
+- Node expansion counted for performance comparison
+
+Start Node: 1  
+Goal Node: 12  
+
+Results:
+
+Both algorithms successfully computed the optimal path.
+
+Observations:
+
+- A* explored fewer nodes compared to Dijkstra.
+- Both produced the same optimal path cost.
+- A* is more efficient due to heuristic guidance.
+
+Conclusion:
+
+The A* algorithm provides better performance in motion planning problems when an admissible heuristic is available. It reduces search space while maintaining optimality.
+
+Output Files Generated:
+
+- astar_path.txt
+- dijkstra_path.txt
+- comparison.txt

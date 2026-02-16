@@ -2,4 +2,4 @@ A* Cost: 1.5558
 A* Nodes Explored: 9
 
 Dijkstra Cost: 1.5558
-Dijkstra Nodes Explored: 14
+Dijkstra Nodes Explored: 12
